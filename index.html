@@ -74,10 +74,13 @@
   .gallery-band h2 { color: #fff; margin-top: 0; }
   .gallery-band .sub { color: #b9c9e8; }
   .photos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
-  .photo { border-radius: 18px; height: 128px; display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; color: #fff; box-shadow: 0 10px 22px rgba(0,0,0,.30); transition: transform .3s ease; }
+  .photo { position: relative; border-radius: 18px; height: 175px; overflow: hidden; background: #241005; box-shadow: 0 10px 22px rgba(0,0,0,.30); transition: transform .3s ease; }
   .photo:hover { transform: translateY(-5px) rotate(-1deg); }
-  .photo b { font-size: 16px; }
-  .photo span { font-size: 13px; opacity: .85; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 12px; color: #fff;
+    background: linear-gradient(180deg, transparent, rgba(20,8,2,.82)); text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+  .photo .cap b { display: block; font-size: 16px; }
+  .photo .cap span { font-size: 13px; opacity: .92; }
   .p1 { background: linear-gradient(150deg, #c96a2e, #8a3d16); }
   .p2 { background: linear-gradient(150deg, #e0a53c, #b96a1e); }
   .p3 { background: linear-gradient(150deg, #7a4a21, #3d2410); }
@@ -184,11 +187,11 @@
   <section class="gallery-band">
     <div class="wrap">
       <h2 class="reveal">Hamari Jhalak</h2>
-      <p class="sub reveal d1">Asal dukaan ki photo yahan lagegi.</p>
+      <p class="sub reveal d1">Dukaan ki asal jhalak — garam chai, fresh samosa.</p>
       <div class="photos">
-        <div class="photo p1 reveal"><b>Masala Chai</b><span>Rs. 15</span></div>
-        <div class="photo p2 reveal d1"><b>Samosa</b><span>Chutney ke saath</span></div>
-        <div class="photo p3 reveal d2"><b>Bun Maska</b><span>Rs. 30</span></div>
+        <div class="photo reveal"><img src="item-photos/real-chai.jpg" alt="Masala Chai"><div class="cap"><b>Masala Chai</b><span>Rs. 15</span></div></div>
+        <div class="photo reveal d1"><img src="item-photos/real-samosa.jpg" alt="Samosa"><div class="cap"><b>Samosa</b><span>Chutney ke saath</span></div></div>
+        <div class="photo reveal d2"><img src="item-photos/real-bun.jpg" alt="Bun Maska"><div class="cap"><b>Bun Maska</b><span>Rs. 30</span></div></div>
       </div>
     </div>
   </section>
